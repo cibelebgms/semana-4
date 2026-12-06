@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="Discografia Duran Duran">
+  <meta property="og:description" content="Álbuns e faixas da banda Duran Duran">
+  <meta property="og:type" content="website">
+  <title>Discografia Duran Duran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <h1 class="logo">Duran Duran</h1>
+    <nav class="menu">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#albuns">Álbuns</a></li>
+        <li><a href="#faixas">Faixas</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="conteudo">
+
+    <section class="banner" id="inicio">
+      <img src="banda.png" alt="Imagem ilustrativa do banner">
+      <div class="banner-texto">
+        <h2>A história do pop em cada faixa</h2>
+        <p>mergulhe nos álbuns que definiram 
+          o som e a estética do Duran Duran.</p>
+      </div>
+    </section>
+
+    <section class="albuns" id="albuns">
+      <h2>Álbuns em destaque</h2>
+      <div class="grade">
+        <article class="album">
+          <img src="1981.D.jpg" alt="Imagem ilustrativa do álbum Duran Duran">
+          <h3>Duran Duran</h3>
+          <p>1981</p>
+        </article>
+        <article class="album">
+          <span class="selo">Destaque</span>
+          <img src="RIO.jpg" alt="Imagem ilustrativa do álbum Rio">
+          <h3>Rio</h3>
+          <p>1982</p>
+        </article>
+        <article class="album">
+          <img src="Seven.ARTR.jpg" alt="Imagem ilustrativa do álbum Seven and the Ragged Tiger">
+          <h3>Seven and the Ragged Tiger</h3>
+          <p>1983</p>
+        </article>
+        <article class="album">
+          <img src="notorius.png" alt="Imagem ilustrativa do álbum Notorious">
+          <h3>Notorious</h3>
+          <p>1986</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faixas" id="faixas">
+      <h2>Faixas do acervo</h2>
+      <article class="lista-faixas">
+        <h3>Rio (1982)</h3>
+        <ol>
+          <li>Rio</li>
+          <li>My Own Way</li>
+          <li>Hungry Like the Wolf</li>
+          <li>Save a Prayer</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="contato" id="contato">
+      <h2>Deixe seu comentário</h2>
+      <form class="formulario">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+
+        <label for="mensagem">Comentário</label>
+        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Qual é o seu álbum favorito?"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>Projeto acadêmico de Desenvolvimento Web Front-End - PUC Minas</p>
+  </footer>
+
+</body>
+</html>
